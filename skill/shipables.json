@@ -1,0 +1,9 @@
+{
+  "version": "1.0.1",
+  "keywords": ["poker", "texas-holdem", "strategy", "player-profiling", "pot-odds", "hand-evaluation"],
+  "categories": ["gaming", "analytics", "strategy"],
+  "author": {
+    "name": "Ned",
+    "github": "ned"
+  }
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<pre id="log"></pre>
+<script>
+const log = document.getElementById('log');
+function l(msg) { log.textContent += msg + '\n'; }
+
+l('Connecting to ws://localhost:8000/api/ws/game ...');
+const ws = new WebSocket('ws://localhost:8000/api/ws/game');
+ws.onopen = () => l('OPEN');
+ws.onmessage = (e) => l('MSG: ' + e.data.slice(0, 120));
+ws.onerror = (e) => l('ERROR: ' + JSON.stringify(e));
+ws.onclose = (e) => l('CLOSE code=' + e.code + ' reason=' + e.reason + ' clean=' + e.wasClean);
+</script>
+</body>
+</html>
